@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+     <meta name="description" content="Frontend Mentor | Todo app">
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Todo app</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div class="bg"></div>
+    <header>
+      <h1>Todo</h1>
+      <div id="theme" aria-label="theme">
+        <input
+          type="radio"
+          name="theme"
+          id="light"
+          value="light"
+          checked
+        /><label for="light"
+          ><img
+            src="./images/icon-sun.svg"
+            width="26"
+            height="26"
+            alt="light mode"
+        /></label>
+        <input type="radio" name="theme" id="dark" value="dark" /><label
+          for="dark"
+          ><img
+            src="./images/icon-moon.svg"
+            width="26"
+            height="26"
+            alt="dark mode"
+        /></label>
+      </div>
+    </header>
+
+    <main id="app">
+      <section class="create-todo" aria-label="create todo">
+        <label for="todo" aria-label="Create a new todo..."></label>
+        <input
+          id="todo"
+          type="text"
+          name="todo"
+          placeholder="Create a new todo..."
+        />
+      </section>
+
+      <section class="items" id="items" aria-label="todo items"></section>
+      <section class="count" id="count" aria-label="count">
+        <p><span>5</span> items left</p>
+      </section>
+
+      <section class="filter" id="filter" aria-label="filter">
+        <label for="all"
+          ><input
+            type="radio"
+            name="filter"
+            id="all"
+            value="all"
+            checked
+          />All</label
+        >
+        <label for="active"
+          ><input
+            type="radio"
+            name="filter"
+            id="active"
+            value="active"
+          />Active</label
+        >
+        <label for="completed"
+          ><input
+            type="radio"
+            name="filter"
+            id="completed"
+            value="completed"
+          />Completed</label
+        >
+      </section>
+      <section class="clear" aria-label="clear">
+        <button type="button" id="clear">Clear Completed</button>
+      </section>
+      <section class="info">
+        <p>Drag and drop to reorder list desktop only</p>
+      </section>
+      <footer>
+        <p>
+          Challenge by
+          <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+            >Frontend Mentor</a
+          >.
+        </p>
+
+        <p>Coded by <a href="https://github.com/yayest">yayest</a>.</p>
+      </footer>
+    </main>
+
+    <template id="item">
+      <div class="item" draggable="true">
+        <input type="checkbox" name="todo" />
+        <label></label>
+        <button type="button" aria-label="delete item">
+          <img src="./images/icon-cross.svg" width="18" height="18" alt="" />
+        </button>
+      </div>
+    </template>
+    <script src="./main.js"></script>
+  </body>
+</html>
